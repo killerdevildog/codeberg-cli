@@ -17,6 +17,13 @@ yarn-error.log*
 .env
 .env.*
 *.local
+.envrc
+
+# common secret files
+*.pem
+*.key
+id_rsa
+id_ed25519
 
 # allow committing examples
 !.env.example
